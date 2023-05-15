@@ -28,6 +28,8 @@ As noted in the README the ESP BOX is very low power. It calls for 5V 1 amp and 
 
 ## ESP BOX Lite
 
+UPDATE: It seems like people think Willow is as cool as we do! From what we can gather ESP BOX hardware is practically sold out now. We will be working to support the ESP BOX Lite with full functionality. The real goal is for Espressif to ramp up manufacturing of ESP BOX - which shouldn't be hard for them as I think the only gaiting component is the plastic enclosure.
+
 As of this writing (May 15 2023) the current image boots and works on the ESP BOX Lite. You can flash for the ESP BOX Lite by selecting "ESP BOX Lite" under the "Audio HAL" section in the configuration main menu.
 
 **CAVEAT** - We don't primarily target the ESP BOX Lite for several reasons:
