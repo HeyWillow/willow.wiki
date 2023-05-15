@@ -49,6 +49,6 @@ In the future we may officially support other ESP32 S3 (or successor S series) b
 
 ## Other Espressif Boards
 
-Per the ESP ADF and ESP SR documentation regular plain 'ol ESP32 boards can run some speech features. However, they are so limited the experience isn't what we would call acceptable.
+Per the ESP ADF and ESP SR documentation regular plain 'ol ESP32 boards can run some speech features. However, they are so limited the experience isn't what we would call acceptable to meet our goals of removing creepy corporate microphones from your environment without any compromises.
 
 We have not investigated support for any other ESP32 based platforms such as the C series.
