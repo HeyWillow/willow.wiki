@@ -1,4 +1,4 @@
-# Welcome to the willow wiki!
+# Welcome to the Willow Wiki!
 
 The wiki is meant to provide more technical detail, tips and tricks, etc for Willow.
 
